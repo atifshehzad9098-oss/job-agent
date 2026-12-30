@@ -2,10 +2,10 @@
 
 This repo is public, so do not put your phone number, email or home address here.
 
-- Name: Ali Sample
-- City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
+- Name: Atif Shehzad
+- City: Khanpur, District Haripur, Pakistan (looking for remote work)
+- Looking for: junior web developer job
+- Skills: Python, MongoDB, Git, basic FastAPI, MERN Stack, Nextjs, JavaScript 
+- Projects: a small food ordering website for a refreshment point
+- Experience: 1.5 month of advanced web development internship 
 - Languages: Urdu, English
